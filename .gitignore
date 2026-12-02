@@ -1,0 +1,48 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Environment files & local secrets (keep .env.example only)
+.env
+.env.*
+!.env.example
+
+# Tokens, credentials, keys, and private adaptation fixtures
+*.token
+*.token.json
+*token*.json
+*secret*
+*credential*
+*.pem
+*.key
+*.p12
+*.pfx
+tokens/
+secrets/
+local_private/
+company_private/
+
+# Logs
+*.log
+*.log.*
+logs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
